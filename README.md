@@ -127,6 +127,7 @@ heloooooooohappy birthday simramnA collection of LeetCode questions to ace the c
 ## Depth-First Search
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vinay5ain/DSA_LEET/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/vinay5ain/DSA_LEET/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/vinay5ain/DSA_LEET/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/vinay5ain/DSA_LEET/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -139,6 +140,7 @@ heloooooooohappy birthday simramnA collection of LeetCode questions to ace the c
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/vinay5ain/DSA_LEET/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/vinay5ain/DSA_LEET/tree/master/1096-brace-expansion-ii) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vinay5ain/DSA_LEET/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/vinay5ain/DSA_LEET/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/vinay5ain/DSA_LEET/tree/master/1267-count-servers-that-communicate) |
 | [3310-remove-methods-from-project](https://github.com/vinay5ain/DSA_LEET/tree/master/3310-remove-methods-from-project) |
@@ -147,6 +149,7 @@ heloooooooohappy birthday simramnA collection of LeetCode questions to ace the c
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vinay5ain/DSA_LEET/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/vinay5ain/DSA_LEET/tree/master/2076-process-restricted-friend-requests) |
 | [3310-remove-methods-from-project](https://github.com/vinay5ain/DSA_LEET/tree/master/3310-remove-methods-from-project) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vinay5ain/DSA_LEET/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -574,4 +577,12 @@ heloooooooohappy birthday simramnA collection of LeetCode questions to ace the c
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/vinay5ain/DSA_LEET/tree/master/3934-smallest-unique-subarray) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vinay5ain/DSA_LEET/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vinay5ain/DSA_LEET/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
