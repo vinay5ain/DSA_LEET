@@ -145,6 +145,7 @@ heloooooooohappy birthday simramnA collection of LeetCode questions to ace the c
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/vinay5ain/DSA_LEET/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vinay5ain/DSA_LEET/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/vinay5ain/DSA_LEET/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/vinay5ain/DSA_LEET/tree/master/1267-count-servers-that-communicate) |
@@ -159,6 +160,7 @@ heloooooooohappy birthday simramnA collection of LeetCode questions to ace the c
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/vinay5ain/DSA_LEET/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/vinay5ain/DSA_LEET/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/vinay5ain/DSA_LEET/tree/master/1096-brace-expansion-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vinay5ain/DSA_LEET/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/vinay5ain/DSA_LEET/tree/master/1254-number-of-closed-islands) |
@@ -185,6 +187,7 @@ heloooooooohappy birthday simramnA collection of LeetCode questions to ace the c
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vinay5ain/DSA_LEET/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vinay5ain/DSA_LEET/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/vinay5ain/DSA_LEET/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/vinay5ain/DSA_LEET/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/vinay5ain/DSA_LEET/tree/master/0836-rectangle-overlap) |
 | [1137-n-th-tribonacci-number](https://github.com/vinay5ain/DSA_LEET/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/vinay5ain/DSA_LEET/tree/master/1140-stone-game-ii) |
@@ -457,6 +460,7 @@ heloooooooohappy birthday simramnA collection of LeetCode questions to ace the c
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/vinay5ain/DSA_LEET/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/vinay5ain/DSA_LEET/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/vinay5ain/DSA_LEET/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/vinay5ain/DSA_LEET/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/vinay5ain/DSA_LEET/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
