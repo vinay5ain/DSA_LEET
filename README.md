@@ -497,6 +497,7 @@ heloooooooohappy birthday simramnA collection of LeetCode questions to ace the c
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/vinay5ain/DSA_LEET/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vinay5ain/DSA_LEET/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vinay5ain/DSA_LEET/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/vinay5ain/DSA_LEET/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -684,4 +685,8 @@ heloooooooohappy birthday simramnA collection of LeetCode questions to ace the c
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/vinay5ain/DSA_LEET/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/vinay5ain/DSA_LEET/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
